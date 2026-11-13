@@ -306,4 +306,6 @@ D = {
 304: "<strong>User guide, support and updates</strong>, with a real person to ask.",
 305: "<strong>I stay with you</strong> with a user guide, support and updates.",
 306: "A version built to order for public agencies, companies and firms: it installs on every PC at once and comes ready for your team’s work.",
+307: "Draw your signature once (if you like, with your printed name, position or license number below) and place it wherever it's needed. Highlight, underline, type and mark with boxes or freehand: everything can be moved and corrected. If you make a mistake, Ctrl+Z undoes it. And if the PDF has fields to fill in, you type right into them.",
+308: "Fill in forms",
 }

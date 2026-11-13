@@ -306,4 +306,6 @@ D = {
 304: "<strong>Benutzerhandbuch, Support und Updates</strong>, mit einer festen Ansprechperson.",
 305: "<strong>Ich begleite Sie</strong> mit Benutzerhandbuch, Support und Updates.",
 306: "Eine Version, die auf Anfrage für Behörden, Unternehmen und Kanzleien erstellt wird: Sie wird auf allen PCs auf einmal installiert und ist auf die Arbeit Ihres Teams vorbereitet.",
+307: "Zeichne deine Unterschrift einmal (wenn du willst, mit Namen, Funktion oder Zulassungsnummer darunter) und setze sie, wo sie gebraucht wird. Markieren, unterstreichen, schreiben und mit Rahmen oder freihand zeichnen: Alles lässt sich verschieben und korrigieren. Wenn du dich vertust, macht Strg+Z es rückgängig. Und hat das PDF Felder zum Ausfüllen, schreibst du direkt hinein.",
+308: "Formulare ausfüllen",
 }
