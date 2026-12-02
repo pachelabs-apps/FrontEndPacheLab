@@ -308,4 +308,6 @@ D = {
 306: "A version built to order for public agencies, companies and firms: it installs on every PC at once and comes ready for your team’s work.",
 307: "Draw your signature once (if you like, with your printed name, position or license number below) and place it wherever it's needed. Highlight, underline, type and mark with boxes or freehand: everything can be moved and corrected. If you make a mistake, Ctrl+Z undoes it. And if the PDF has fields to fill in, you type right into them.",
 308: "Fill in forms",
+309: "From Word to PDF",
+310: "Turn a Word document into a PDF to send it. Headings, bold text, lists, tables and images are kept, without uploading the file to any website.",
 }

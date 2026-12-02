@@ -308,4 +308,6 @@ D = {
 306: "Eine Version, die auf Anfrage für Behörden, Unternehmen und Kanzleien erstellt wird: Sie wird auf allen PCs auf einmal installiert und ist auf die Arbeit Ihres Teams vorbereitet.",
 307: "Zeichne deine Unterschrift einmal (wenn du willst, mit Namen, Funktion oder Zulassungsnummer darunter) und setze sie, wo sie gebraucht wird. Markieren, unterstreichen, schreiben und mit Rahmen oder freihand zeichnen: Alles lässt sich verschieben und korrigieren. Wenn du dich vertust, macht Strg+Z es rückgängig. Und hat das PDF Felder zum Ausfüllen, schreibst du direkt hinein.",
 308: "Formulare ausfüllen",
+309: "Von Word zu PDF",
+310: "Mach aus einem Word-Dokument ein PDF zum Versenden. Überschriften, Fettdruck, Listen, Tabellen und Bilder bleiben erhalten, ohne die Datei auf eine Webseite hochzuladen.",
 }
