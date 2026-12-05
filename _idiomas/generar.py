@@ -189,7 +189,7 @@ def main():
             agregar_idiomas(soup, codigo, p)
             destino = os.path.join(SITIO, p) if codigo == "es" else os.path.join(SITIO, codigo, p)
             os.makedirs(os.path.dirname(destino), exist_ok=True)
-            open(destino, 'w', encoding='utf-8').write(str(soup))
+            open(destino, 'w', encoding='utf-8', newline='').write(str(soup))  # sin pasar a CRLF en Windows
     print("listo")
 
 

@@ -56,7 +56,7 @@ def main():
         ruta = os.path.join(SITIO, rel)
         s = open(ruta, encoding="utf-8").read()
         n = s.count(vieja)
-        open(ruta, "w", encoding="utf-8").write(s.replace(vieja, nueva))
+        open(ruta, "w", encoding="utf-8", newline="").write(s.replace(vieja, nueva))  # sin pasar a CRLF en Windows
         print(f"  {rel}: {n} cambios")
     subprocess.run([sys.executable, os.path.join(AQUI, "generar.py")], check=True)
     print(f"\nListo: el sitio quedó en {nueva}. Revisalo, hacé el commit y subilo (git push).")
