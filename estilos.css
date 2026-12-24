@@ -827,3 +827,29 @@ a.ficha:hover { border-color: var(--rojo); color: var(--tinta); transform: trans
 .descargar__licencia a:hover, .descargar__licencia a:focus-visible { opacity: 1; text-decoration: underline; }
 .organizaciones__botones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
 .organizaciones__texto .organizaciones__botones .boton { margin-top: 0; }
+
+/* ---------- Historietas ---------- */
+.historietas__lista { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 18px; }
+.historieta-tarjeta { display: grid; grid-template-columns: minmax(150px, 220px) 1fr; gap: 22px; align-items: center; padding: 18px; border-radius: 24px; background: var(--mesa); border: 1px solid var(--linea); color: var(--tinta); text-decoration: none; transition: transform .2s ease, background .2s ease; }
+.historieta-tarjeta:hover { transform: translateY(-3px); background: var(--rojo-claro); color: var(--tinta); }
+.historieta-tarjeta__portada { width: 100%; height: auto; border-radius: 12px; box-shadow: 0 14px 30px -16px rgba(0, 0, 0, .55); }
+.historieta-tarjeta__texto { display: grid; gap: 8px; }
+.historieta-tarjeta__serie { font-weight: 700; color: var(--rojo-oscuro); text-transform: uppercase; letter-spacing: .06em; font-size: .85rem; }
+.historieta-tarjeta h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; letter-spacing: -0.02em; color: var(--tinta); }
+.historieta-tarjeta p { color: var(--tinta-suave); max-width: 55ch; }
+.historieta-tarjeta__datos { font-size: .92rem; color: var(--tinta-suave); }
+.historieta-tarjeta__ir { font-weight: 700; color: var(--rojo-oscuro); }
+@media (max-width: 600px) { .historieta-tarjeta { grid-template-columns: 1fr; } .historieta-tarjeta__portada { max-width: 260px; } }
+
+.lector { max-width: 760px; margin: 0 auto; padding: 36px 16px 90px; }
+.lector h1 { margin-top: 10px; font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; letter-spacing: -0.03em; }
+.lector__bajada { margin-top: 6px; color: var(--tinta-suave); }
+.lector__acciones { margin: 18px 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.lector__boton { display: inline-block; padding: 10px 18px; border-radius: 999px; background: var(--rojo); color: #fff; font-weight: 700; text-decoration: none; }
+.lector__boton:hover { background: var(--rojo-oscuro); color: #fff; }
+.lector__boton--claro { background: var(--mesa); color: var(--tinta); border: 1px solid var(--linea); }
+.lector__boton--claro:hover { background: var(--rojo-claro); color: var(--tinta); }
+/* las páginas van una debajo de la otra, sin espacio, como se lee un manhwa */
+.lector__paginas { display: flex; flex-direction: column; margin: 0 -16px; background: #111; }
+.lector__pagina { display: block; width: 100%; height: auto; }
+.lector__fin { margin-top: 26px; font-weight: 700; text-align: center; }

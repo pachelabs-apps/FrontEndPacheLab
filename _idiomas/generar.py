@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup, NavigableString, Comment, Tag
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SITIO = os.path.dirname(AQUI)
-PAGINAS = ["index.html", "ozone-pdf.html", "privacidad.html", "juegos.html", "labcin-salta.html", "atrapa-tus-datos.html"]
+PAGINAS = ["index.html", "ozone-pdf.html", "privacidad.html", "juegos.html", "labcin-salta.html", "atrapa-tus-datos.html", "historietas.html", "super-zombieada-v01.html"]
 IDIOMAS = [("es", "Español"), ("en", "English"), ("de", "Deutsch"), ("zh", "中文"),
            ("ja", "日本語"), ("ru", "Русский")]
 DOMINIO = "https://pachelabs.net/"
